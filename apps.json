@@ -90,7 +90,7 @@
     },
     {
       "id": "io.anotherme.diary",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "title": "Diary",
       "description": "Voice and written diary with private-first quarantine, editable transcript history, source-linked extraction and explicit Core chat handoff.",
       "source_repository": "https://github.com/MatousVavra/anotherme-app-diary",
@@ -129,8 +129,8 @@
         "cpu": 1,
         "pids": 128
       },
-      "image": "ghcr.io/matousvavra/anotherme-app-diary@sha256:ed593617d3eaa58fb75f8acf19afc64ec12c569e2ae01471ae47358c5b7ea628",
-      "digest": "sha256:ed593617d3eaa58fb75f8acf19afc64ec12c569e2ae01471ae47358c5b7ea628"
+      "image": "ghcr.io/matousvavra/anotherme-app-diary@sha256:d6d7ba9f46dd3384625ce0045413f7beb39782cf3f2b3a89b7b2e044772f1a76",
+      "digest": "sha256:d6d7ba9f46dd3384625ce0045413f7beb39782cf3f2b3a89b7b2e044772f1a76"
     }
   ]
 }
