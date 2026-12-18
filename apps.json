@@ -3,7 +3,7 @@
   "apps": [
     {
       "id": "io.anotherme.calendar",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "title": "Calendar",
       "description": "A primary personal calendar with importance, deadlines, timing constraints, recurrence and full-fidelity import/export. Google Calendar is an optional projection, never the internal schema.",
       "source_repository": "https://github.com/MatousVavra/anotherme-app-calendar",
@@ -48,12 +48,12 @@
         "cpu": 0.5,
         "pids": 64
       },
-      "image": "ghcr.io/matousvavra/anotherme-app-calendar@sha256:a094ad7cca888c40a72fa4af6f980311014ed9ab9719537c628c696a17cf86e8",
-      "digest": "sha256:a094ad7cca888c40a72fa4af6f980311014ed9ab9719537c628c696a17cf86e8"
+      "image": "ghcr.io/matousvavra/anotherme-app-calendar@sha256:7dc7d98ed7ea47e906c0fe18893b25a4d9c4b76f69e26c9eba27386a1dac68ca",
+      "digest": "sha256:7dc7d98ed7ea47e906c0fe18893b25a4d9c4b76f69e26c9eba27386a1dac68ca"
     },
     {
       "id": "io.anotherme.contacts",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "title": "Contacts",
       "description": "Relationship-aware contacts with channels, important dates, provenance and explicit merge review. vCard and full-fidelity JSON import/export.",
       "source_repository": "https://github.com/MatousVavra/anotherme-app-contacts",
@@ -85,12 +85,12 @@
         "cpu": 0.5,
         "pids": 64
       },
-      "image": "ghcr.io/matousvavra/anotherme-app-contacts@sha256:34bbf4dfa75bec5bef01418643446fce7fb48170a2e603bafdb3c3726d78d065",
-      "digest": "sha256:34bbf4dfa75bec5bef01418643446fce7fb48170a2e603bafdb3c3726d78d065"
+      "image": "ghcr.io/matousvavra/anotherme-app-contacts@sha256:92c156f1605606b459e6bdbe56068f3eac655bb4b6dbd3d80744b3b987485be7",
+      "digest": "sha256:92c156f1605606b459e6bdbe56068f3eac655bb4b6dbd3d80744b3b987485be7"
     },
     {
       "id": "io.anotherme.diary",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "title": "Diary",
       "description": "Voice and written diary with private-first quarantine, editable transcript history, source-linked extraction and explicit Core chat handoff.",
       "source_repository": "https://github.com/MatousVavra/anotherme-app-diary",
@@ -129,8 +129,8 @@
         "cpu": 1,
         "pids": 128
       },
-      "image": "ghcr.io/matousvavra/anotherme-app-diary@sha256:d6d7ba9f46dd3384625ce0045413f7beb39782cf3f2b3a89b7b2e044772f1a76",
-      "digest": "sha256:d6d7ba9f46dd3384625ce0045413f7beb39782cf3f2b3a89b7b2e044772f1a76"
+      "image": "ghcr.io/matousvavra/anotherme-app-diary@sha256:2ec0332d81f4aded6e2ac829ff73c7e6b3354ae83a4acafbf477f45f1fe6241d",
+      "digest": "sha256:2ec0332d81f4aded6e2ac829ff73c7e6b3354ae83a4acafbf477f45f1fe6241d"
     }
   ]
 }
