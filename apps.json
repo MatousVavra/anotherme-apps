@@ -1,4 +1,136 @@
 {
   "schema": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "io.anotherme.calendar",
+      "version": "0.3.0",
+      "title": "Calendar",
+      "description": "A primary personal calendar with importance, deadlines, timing constraints, recurrence and full-fidelity import/export. Google Calendar is an optional projection, never the internal schema.",
+      "source_repository": "https://github.com/MatousVavra/anotherme-app-calendar",
+      "permissions": [
+        "llm",
+        "chat",
+        "notifications",
+        "mcp"
+      ],
+      "web": {
+        "enabled": true,
+        "path": "/"
+      },
+      "mcp": {
+        "enabled": true,
+        "path": "/mcp"
+      },
+      "health": {
+        "live": "/health/live",
+        "ready": "/health/ready"
+      },
+      "settings_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "GOOGLE_OAUTH_JSON": {
+            "type": "string",
+            "writeOnly": true
+          },
+          "GOOGLE_CALENDAR_ID": {
+            "type": "string",
+            "default": "primary"
+          },
+          "GOOGLE_TIMEOUT_SECONDS": {
+            "type": "string",
+            "default": "15"
+          }
+        }
+      },
+      "requirements": {
+        "memory_mb": 256,
+        "cpu": 0.5,
+        "pids": 64
+      },
+      "image": "ghcr.io/matousvavra/anotherme-app-calendar@sha256:a094ad7cca888c40a72fa4af6f980311014ed9ab9719537c628c696a17cf86e8",
+      "digest": "sha256:a094ad7cca888c40a72fa4af6f980311014ed9ab9719537c628c696a17cf86e8"
+    },
+    {
+      "id": "io.anotherme.contacts",
+      "version": "0.2.0",
+      "title": "Contacts",
+      "description": "Relationship-aware contacts with channels, important dates, provenance and explicit merge review. vCard and full-fidelity JSON import/export.",
+      "source_repository": "https://github.com/MatousVavra/anotherme-app-contacts",
+      "permissions": [
+        "llm",
+        "chat",
+        "notifications",
+        "mcp"
+      ],
+      "web": {
+        "enabled": true,
+        "path": "/"
+      },
+      "mcp": {
+        "enabled": true,
+        "path": "/mcp"
+      },
+      "health": {
+        "live": "/health/live",
+        "ready": "/health/ready"
+      },
+      "settings_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      },
+      "requirements": {
+        "memory_mb": 256,
+        "cpu": 0.5,
+        "pids": 64
+      },
+      "image": "ghcr.io/matousvavra/anotherme-app-contacts@sha256:34bbf4dfa75bec5bef01418643446fce7fb48170a2e603bafdb3c3726d78d065",
+      "digest": "sha256:34bbf4dfa75bec5bef01418643446fce7fb48170a2e603bafdb3c3726d78d065"
+    },
+    {
+      "id": "io.anotherme.diary",
+      "version": "0.3.0",
+      "title": "Diary",
+      "description": "Voice and written diary with private-first quarantine, editable transcript history, source-linked extraction and explicit Core chat handoff.",
+      "source_repository": "https://github.com/MatousVavra/anotherme-app-diary",
+      "permissions": [
+        "llm",
+        "chat",
+        "notifications",
+        "mcp"
+      ],
+      "web": {
+        "enabled": true,
+        "path": "/"
+      },
+      "mcp": {
+        "enabled": true,
+        "path": "/mcp"
+      },
+      "health": {
+        "live": "/health/live",
+        "ready": "/health/ready"
+      },
+      "settings_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "DIARY_EXTRACTION_MODEL": {
+            "type": "string"
+          },
+          "DIARY_HANDOFF_ALLOWED_TOOLS": {
+            "type": "string"
+          }
+        }
+      },
+      "requirements": {
+        "memory_mb": 512,
+        "cpu": 1,
+        "pids": 128
+      },
+      "image": "ghcr.io/matousvavra/anotherme-app-diary@sha256:ed593617d3eaa58fb75f8acf19afc64ec12c569e2ae01471ae47358c5b7ea628",
+      "digest": "sha256:ed593617d3eaa58fb75f8acf19afc64ec12c569e2ae01471ae47358c5b7ea628"
+    }
+  ]
 }

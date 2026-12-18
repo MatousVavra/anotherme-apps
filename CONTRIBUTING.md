@@ -1,8 +1,8 @@
-# AnotherMe Community Applications
+# AnotherMe Applications
 
-This repository is the curated index for AnotherMe community applications.
-Adding or updating an application happens via pull request - the PR is the
-review gate.
+This repository is the canonical catalog for AnotherMe applications, both first-party
+and community. Adding or updating an application happens via pull request - the PR is
+the review gate.
 
 ## Submitting an application
 
@@ -20,7 +20,7 @@ review gate.
 
 Reviewers verify, before merging:
 
-- [ ] `id` matches the manifest, is reverse-DNS, and does not use `io.anotherme.*`
+- [ ] `id` matches the manifest and is reverse-DNS; `io.anotherme.*` is reserved for first-party entries
 - [ ] `image` is `repository@sha256:...` and `digest` equals the digest in `image`
 - [ ] The image exists, is multi-arch, and was built from the tagged source in `source_repository`
 - [ ] Declared permissions match what the code actually uses (`llm`, `chat`, `notifications`, `mcp`)
@@ -34,5 +34,6 @@ Reviewers verify, before merging:
 ## Updating an application
 
 Publish the new release, then bump that entry's `version`, `image` and
-`digest` in a PR. Users only ever install releases listed here - pinning is
-the point of curation.
+`digest` in a PR. Core refreshes this catalog on explicit request, so users do
+not need a Core rebuild to discover an update. Users only ever install releases
+listed here - pinning is the point of curation.
